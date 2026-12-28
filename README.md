@@ -9,4 +9,4 @@ In here you'll find:
 
 **Final R15 turn and wave animation file (with blank rig)**
 
-**Final R6 walk animation file (with blank rig)**
+**Final R6 walk animation file (with Aeresei's Rig)**
